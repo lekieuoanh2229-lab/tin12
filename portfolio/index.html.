@@ -104,7 +104,7 @@
       </div>
       <div class="journey-grid">
         <article class="polaroid">
-          <img class="journey-img" src="images/primary.jpg" alt="Tiểu học">
+          <img class="journey-img" src="images/NHỎ.jpg" alt="Tiểu học">
           <h3>Primary School</h3><p>Những ngày đầu tiên.</p>
         </article>
         <article class="polaroid">
@@ -126,10 +126,10 @@
         <p>Một vài khung hình lưu giữ thời gian.</p>
       </div>
     <div class="memory-grid">
-        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800" alt="Memory">
-        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Memory">
-        <img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?w=800" alt="Memory">
-        <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=800" alt="Memory">
+        <img src="https://AE.jpg" alt="Memory">
+        <img src="https://NHI.jpg" alt="Memory">
+        <img src="https://TONG.jpg" alt="Memory">
+        <img src="https://12A6.jpg" alt="Memory">
       </div>
       <p class="small-note">Bạn có thể thay những ảnh mẫu bằng ảnh kỷ niệm của mình.</p>
     </section>
