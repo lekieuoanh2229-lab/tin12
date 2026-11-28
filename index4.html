@@ -2082,7 +2082,226 @@
         </div>
       </div>
     </section>
+<!-- ==========================================================
+     BỘ PHIM YÊU THÍCH (3 BÌA LỚN - DẠNG ALBUM / POSTER ARCHIVE)
+     Đặt ngay sau phần Âm nhạc
+     ========================================================== -->
+<section class="favorite-films-section" aria-label="Bộ phim yêu thích">
+  <div class="films-header">
+    <span class="films-badge">SCREEN ARCHIVE • FAVORITE FILMS</span>
+    <h2>3 bộ phim tủ của mình</h2>
+    <p class="films-sub">Những cuốn phim xem đi xem lại vẫn thấy nhiều dư âm</p>
+  </div>
 
+  <div class="films-album-grid">
+    <!-- Bìa phim 1 -->
+    <article class="film-sleeve film-card-1">
+      <div class="washi-tape top-left tape-peach" aria-hidden="true"></div>
+      <div class="film-poster-frame">
+        <img src="vddt" alt="Vẻ đẹp đích thực" loading="lazy" />
+        <span class="film-num">NO. 01</span>
+      </div>
+      <div class="film-meta">
+        <div class="film-top-row">
+          <span class="film-tag">Lãng mạn </span>
+          <span class="film-year">2020</span>
+        </div>
+        <h3 class="film-title">Vẻ đẹp đích thực</h3>
+        <p class="film-note">Một câu ngắn gọn vì sao thích hoặc cảnh/cảm giác đọng lại nhất.</p>
+      </div>
+    </article>
+
+    <!-- Bìa phim 2 -->
+    <article class="film-sleeve film-card-2">
+      <div class="washi-tape top-left tape-mint" aria-hidden="true"></div>
+      <div class="film-poster-frame">
+        <img src="homeal" alt="Ở nhà một mình" loading="lazy" />
+        <span class="film-num">NO. 02</span>
+      </div>
+      <div class="film-meta">
+        <div class="film-top-row">
+          <span class="film-tag">Trẻ em/Hài </span>
+          <span class="film-year">1990</span>
+        </div>
+        <h3 class="film-title">Ở nhà một mình</h3>
+        <p class="film-note">Màu phim, nhạc phim hay nhân vật khiến mình nhớ mãi.</p>
+      </div>
+    </article>
+
+    <!-- Bìa phim 3 -->
+    <article class="film-sleeve film-card-3">
+      <div class="washi-tape bottom-right tape-peach" aria-hidden="true"></div>
+      <div class="film-poster-frame">
+        <img src="ttat" alt="Những thiên thần áo trắng" loading="lazy" />
+        <span class="film-num">NO. 03</span>
+      </div>
+      <div class="film-meta">
+        <div class="film-top-row">
+          <span class="film-tag">Hài</span>
+          <span class="film-year">2009</span>
+        </div>
+        <h3 class="film-title">TNhững thiên thần áo trắng</h3>
+        <p class="film-note">Hợp để bật xem lúc tối muộn hoặc những ngày cần chậm lại.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+  .favorite-films-section {
+    max-width: 1120px;
+    margin: 44px auto;
+    padding: 0 20px;
+  }
+
+  .films-header {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+
+  .films-badge {
+    display: inline-block;
+    background: #2b1e29;
+    color: #ffeaf2;
+    font-size: 0.72rem;
+    letter-spacing: 0.09em;
+    padding: 4px 12px;
+    border-radius: 6px;
+    text-transform: uppercase;
+  }
+
+  .films-header h2 {
+    margin: 10px 0 6px;
+    font-size: 2rem;
+  }
+
+  .films-sub {
+    margin: 0;
+    font-size: 0.95rem;
+    opacity: 0.8;
+  }
+
+  /* 3 bìa lớn dàn hàng ngang như album sưu tập */
+  .films-album-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: start;
+  }
+
+  .film-sleeve {
+    position: relative;
+    background: #fffdfb;
+    border: 2px solid #2b1e29;
+    border-radius: 14px;
+    padding: 12px 12px 16px;
+    box-shadow: 6px 6px 0 #2b1e29;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+  }
+
+  .film-card-1 {
+    transform: rotate(-1.2deg);
+    background: #fff8fa;
+  }
+  .film-card-2 {
+    transform: rotate(1deg);
+    margin-top: 16px; /* Tạo nhịp so le nhẹ kiểu bày bìa album */
+    background: #f5fbf8;
+  }
+  .film-card-3 {
+    transform: rotate(-0.8deg);
+    background: #f8f6ff;
+  }
+
+  .film-sleeve:hover {
+    transform: translate(-3px, -6px) rotate(0deg);
+    box-shadow: 10px 10px 0 #e0578d;
+    z-index: 2;
+  }
+
+  /* Khung bìa phim lớn dọc chuẩn poster/album */
+  .film-poster-frame {
+    position: relative;
+    aspect-ratio: 2 / 3;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1.5px solid rgba(43, 30, 41, 0.25);
+    background: #ece6ea;
+  }
+
+  .film-poster-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+  }
+
+  .film-num {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(43, 30, 41, 0.88);
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 3px 8px;
+    border-radius: 999px;
+  }
+
+  .film-meta {
+    padding: 12px 4px 2px;
+  }
+
+  .film-top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+
+  .film-tag {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: rgba(224, 87, 141, 0.14);
+    color: #9e2a58;
+  }
+
+  .film-year {
+    font-size: 0.78rem;
+    opacity: 0.7;
+  }
+
+  .film-title {
+    margin: 0 0 6px;
+    font-size: 1.15rem;
+    line-height: 1.3;
+  }
+
+  .film-note {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.45;
+    opacity: 0.85;
+  }
+
+  @media (max-width: 860px) {
+    .films-album-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    .film-card-1,
+    .film-card-2,
+    .film-card-3 {
+      transform: none;
+      margin-top: 0;
+    }
+  }
+</style>
     <!-- ======================================================================
          5. THỜI GIAN BIỂU TUẦN
          ====================================================================== -->
