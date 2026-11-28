@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lê Kiều Oanh | My Little Digital World</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="petals" id="petals"></div>
+
+  <header>
+    <a class="logo" href="#home">Oanh's Journal <span>✿</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#interests">Interests</a>
+      <a href="#journey">Journey</a>
+      <a href="#memories">Memories</a>
+      <a href="#movies">Movies</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-note">A little world made by me ♡</div>
+      <p class="eyebrow">WELCOME TO MY PERSONAL SPACE</p>
+      <h1>My Little<br><span>Digital World</span></h1>
+      <p class="hero-desc">A collection of little things that make me who I am.</p>
+      <a class="main-btn" href="#about">Explore my world ↓</a>
+      <div class="hero-stamp">EST.<br>2026</div>
+      <div class="hero-flower">✿</div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading">
+        <span>01 / GET TO KNOW ME</span>
+        <h2>Hello, it's me!</h2>
+      </div>
+      <div class="about-card">
+        <div class="portrait">
+          <div class="portrait-placeholder">YOUR<br>PHOTO HERE</div>
+          <span class="tape"></span>
+        </div>
+        <div class="about-content">
+          <p class="eyebrow">A LITTLE INTRODUCTION</p>
+          <h3>Lê Kiều Oanh</h3>
+          <p class="class-tag">STUDENT · CLASS 12A06</p>
+          <p>Xin chào! Đây là góc nhỏ lưu giữ những điều về mình. Từ sở thích, những khoảnh khắc đáng nhớ cho đến những bộ phim yêu thích.</p>
+          <p>Một chút sáng tạo, một chút hoài niệm và rất nhiều điều đang chờ được khám phá.</p>
+          <div class="signature">Nice to meet you ♡</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="interests">
+      <div class="section-heading">
+        <span>02 / THINGS I LOVE</span>
+        <h2>My Interests</h2>
+        <p>Những điều khiến ngày thường trở nên thú vị hơn.</p>
+      </div>
+      <div class="interest-grid">
+        <article class="interest-card">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=700" alt="Art">
+          <h3>Drawing & Art</h3><p>Thế giới của màu sắc và sáng tạo.</p>
+          <a href="#" target="_blank">My TikTok ↗</a>
+        </article>
+        <article class="interest-card">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=700" alt="Books">
+          <h3>Reading</h3><p>Những câu chuyện và thế giới mới.</p>
+          <a href="#" target="_blank">Explore ↗</a>
+        </article>
+        <article class="interest-card">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=700" alt="Music">
+          <h3>Music</h3><p>Giai điệu cho mọi tâm trạng.</p>
+          <a href="#" target="_blank">Listen ↗</a>
+        </article>
+        <article class="interest-card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=700" alt="Movies">
+          <h3>Movies</h3><p>Những bộ phim mình yêu thích.</p>
+          <a href="#movies">My collection ↗</a>
+        </article>
+        <article class="interest-card">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700" alt="Nature">
+          <h3>Nature</h3><p>Những góc nhỏ bình yên.</p>
+          <a href="#" target="_blank">Discover ↗</a>
+        </article>
+        <article class="interest-card">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700" alt="Photography">
+          <h3>Photography</h3><p>Lưu giữ những khoảnh khắc đẹp.</p>
+          <a href="#" target="_blank">My TikTok ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section journey" id="journey">
+      <div class="section-heading">
+        <span>03 / GROWING UP</span>
+        <h2>My Growing Journey</h2>
+        <p>Ba chặng đường, ba phiên bản của mình.</p>
+      </div>
+      <div class="journey-grid">
+        <article class="polaroid">
+          <div class="photo-slot">ADD YOUR PHOTO</div>
+          <h3>Primary School</h3><p>Những ngày đầu tiên.</p>
+        </article>
+        <article class="polaroid">
+          <div class="photo-slot">ADD YOUR PHOTO</div>
+          <h3>Middle School</h3><p>Những năm tháng trưởng thành.</p>
+        </article>
+        <article class="polaroid">
+          <div class="photo-slot">ADD YOUR PHOTO</div>
+          <h3>High School</h3><p>Thanh xuân của hiện tại.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="memories">
+      <div class="section-heading">
+        <span>04 / LITTLE MOMENTS</span>
+        <h2>Memory Archive</h2>
+        <p>Một vài khung hình lưu giữ thời gian.</p>
+      </div>
+      <div class="memory-grid">
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800" alt="Memory">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Memory">
+        <img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?w=800" alt="Memory">
+        <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=800" alt="Memory">
+      </div>
+      <p class="small-note">Bạn có thể thay những ảnh mẫu bằng ảnh kỷ niệm của mình.</p>
+    </section>
+
+    <section class="section movies" id="movies">
+      <div class="section-heading">
+        <span>05 / ON MY SCREEN</span>
+        <h2>Movie Collection</h2>
+        <p>Những bộ phim để lại dấu ấn trong mình.</p>
+      </div>
+      <div class="movie-grid">
+        <article class="movie-card">
+          <img src="https://image.tmdb.org/t/p/w500/2CAL2433ZeIihfX1Hb2139CX0pW.jpg" alt="Cinderella">
+          <h3>Cinderella</h3><p>Animation · 1950</p>
+        </article>
+        <article class="movie-card">
+          <img src="https://image.tmdb.org/t/p/w500/7WUHnWGx5OO145IRxPDUkQSh4C7.jpg" alt="Movie poster">
+          <h3>Movie title</h3><p>Replace with your favorite</p>
+        </article>
+        <article class="movie-card">
+          <img src="https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgknONONX.jpg" alt="Movie poster">
+          <h3>Movie title</h3><p>Replace with your favorite</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section music">
+      <div class="music-card">
+        <div class="music-cover">♫</div>
+        <div class="music-info">
+          <span class="eyebrow">NOW PLAYING</span>
+          <h2>A song for this little world</h2>
+          <p>Thêm đường dẫn file nhạc của bạn vào đây.</p>
+          <audio id="audio" controls>
+            <source src="" type="audio/mpeg">
+            Trình duyệt không hỗ trợ phát nhạc.
+          </audio>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with love & creativity ♡</p>
+    <p>© 2026 · Oanh's Little Journal</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
