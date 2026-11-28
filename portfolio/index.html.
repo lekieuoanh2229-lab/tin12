@@ -84,7 +84,7 @@
           <a href="#movies">My collection ↗</a>
         </article>
         <article class="interest-card">
-          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700" alt="Nature">
+          <img src="phc.jpg" alt="Nature">
           <h3>Nature</h3><p>Những góc nhỏ bình yên.</p>
           <a href="#" target="_blank">Discover ↗</a>
         </article>
