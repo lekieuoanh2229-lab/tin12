@@ -67,7 +67,11 @@ document.querySelectorAll(".memory-grid img").forEach(img => {
     document.body.appendChild(overlay);
   });
 });
-
+function playSong(src) {
+  const audio = document.getElementById("audio");
+  audio.src = src;
+  audio.play();
+}
 // Không tự động phát nhạc
 const audio = document.getElementById("audio");
 audio.pause();
