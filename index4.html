@@ -1713,6 +1713,62 @@
     }
   }
 </style>
+    <style>
+  /* Tạo độ nghiêng nhẹ luân phiên cho từng thẻ nhìn tự nhiên hơn */
+  .milestones-grid .milestone-item:nth-child(1),
+  .class-memories-grid .milestone-item:nth-child(1) {
+    transform: rotate(-1.5deg) !important;
+  }
+  .milestones-grid .milestone-item:nth-child(2),
+  .class-memories-grid .milestone-item:nth-child(2) {
+    transform: rotate(1.2deg) !important;
+  }
+  .milestones-grid .milestone-item:nth-child(3),
+  .class-memories-grid .milestone-item:nth-child(3) {
+    transform: rotate(-1deg) !important;
+  }
+  .class-memories-grid .milestone-item:nth-child(4) {
+    transform: rotate(1.5deg) !important;
+  }
+
+  /* Hover thì thẳng lại và nhấc nhẹ lên */
+  .milestones-grid .milestone-item:hover,
+  .class-memories-grid .milestone-item:hover {
+    transform: translateY(-6px) rotate(0deg) !important;
+    box-shadow: 0 12px 24px rgba(219, 112, 147, 0.18);
+  }
+
+  /* Viền khung ảnh mảnh kiểu dán giấy + thêm dòng note nhỏ xinh */
+  .milestone-photo {
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.7);
+  }
+
+  /* Badge tiêu đề nhìn giống tem dán sổ tay */
+  .milestones-badge {
+    background: #fff0f5;
+    border: 1px dashed #f3a6c0;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+
+  /* Chỉnh chữ stamp (MEM 01, STAGE 03...) gọn lại không bị rớt dòng lẻ */
+  .polaroid-caption {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .polaroid-caption .stamp {
+    white-space: nowrap;
+    font-size: 0.72rem;
+    padding: 2px 6px;
+    border-radius: 6px;
+    background: rgba(255, 182, 193, 0.25);
+  }
+</style>
     <!-- ======================================================================
          2. THÔNG TIN CÁ NHÂN (BENTO SCRAPBOOK)
          ====================================================================== -->
