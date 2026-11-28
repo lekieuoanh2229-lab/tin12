@@ -141,17 +141,17 @@
         <p>Những bộ phim để lại dấu ấn trong mình.</p>
       </div>
       <div class="movie-grid">
-        <article class="movie-card">
-          <img src="https://image.tmdb.org/t/p/w500/2CAL2433ZeIihfX1Hb2139CX0pW.jpg" alt="Cinderella">
-          <h3>Cinderella</h3><p>Animation · 1950</p>
+    <article class="movie-card">
+          <img src="vddt" alt="Vẻ đẹp đích thực">
+          <h3>Vẻ đẹp đích thực</h3><p>2020 ‧ Lãng mạn</p>
         </article>
         <article class="movie-card">
-          <img src="https://image.tmdb.org/t/p/w500/7WUHnWGx5OO145IRxPDUkQSh4C7.jpg" alt="Movie poster">
-          <h3>Movie title</h3><p>Replace with your favorite</p>
+          <img src="ttat" alt="Thiên thần áo trắng">
+          <h3Thiên thần áo trắng</h3><p>2009 ‧ Hài</p>
         </article>
         <article class="movie-card">
-          <img src="https://image.tmdb.org/t/p/w500/q719jXXEzOoYaps6babgknONONX.jpg" alt="Movie poster">
-          <h3>Movie title</h3><p>Replace with your favorite</p>
+          <img src="https://homeal" alt="Ở nhà một mình">
+          <h3>Ở nhà một mình</h3><p>1990 ‧ Trẻ em/Hài</p>
         </article>
       </div>
     </section>
@@ -163,10 +163,26 @@
           <span class="eyebrow">NOW PLAYING</span>
           <h2>A song for this little world</h2>
           <p>Thêm đường dẫn file nhạc của bạn vào đây.</p>
-          <audio id="audio" controls>
-            <source src="" type="audio/mpeg">
-            Trình duyệt không hỗ trợ phát nhạc.
-          </audio>
+         <div class="playlist">
+  <p>My Playlist</p>
+
+  <div class="song">
+    <img src="7tinh" alt="Thất tình">
+    <button onclick="playSong('music/song1.mp3')">Song 01</button>
+  </div>
+
+  <div class="song">
+    <img src="images/song2.jpg" alt="Ảnh bìa bài 2">
+    <button onclick="playSong('music/song2.mp3')">Song 02</button>
+  </div>
+
+  <div class="song">
+    <img src="images/song3.jpg" alt="Ảnh bìa bài 3">
+    <button onclick="playSong('music/song3.mp3')">Song 03</button>
+  </div>
+
+  <audio id="audio" controls></audio>
+</div>
         </div>
       </div>
     </section>
