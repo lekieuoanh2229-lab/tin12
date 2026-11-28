@@ -89,7 +89,7 @@
           <a href="#" target="_blank">Discover ↗</a>
         </article>
         <article class="interest-card">
-          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700" alt="Photography">
+          <img src="hien.jpg">
           <h3>Photography</h3><p>Lưu giữ những khoảnh khắc đẹp.</p>
           <a href="#" target="_blank">My TikTok ↗</a>
         </article>
@@ -104,15 +104,15 @@
       </div>
       <div class="journey-grid">
         <article class="polaroid">
-          <div class="photo-slot">ADD YOUR PHOTO</div>
+          <img class="journey-img" src="images/primary.jpg" alt="Tiểu học">
           <h3>Primary School</h3><p>Những ngày đầu tiên.</p>
         </article>
         <article class="polaroid">
-          <div class="photo-slot">ADD YOUR PHOTO</div>
+          <img class="journey-img" src="images/primary.jpg" alt="THCS">
           <h3>Middle School</h3><p>Những năm tháng trưởng thành.</p>
         </article>
         <article class="polaroid">
-          <div class="photo-slot">ADD YOUR PHOTO</div>
+          <img class="journey-img" src="images/primary.jpg" alt="THPT">
           <h3>High School</h3><p>Thanh xuân của hiện tại.</p>
         </article>
       </div>
