@@ -108,11 +108,12 @@
           <h3>Primary School</h3><p>Những ngày đầu tiên.</p>
         </article>
         <article class="polaroid">
-          <img class="journey-img" src="images/primary.jpg" alt="THCS">
+          <img class="journey-img" src="images/z8540036294513_d1fb25ee2959c9fe4e2cd6f285633e9c.jpg
+" alt="THCS">
           <h3>Middle School</h3><p>Những năm tháng trưởng thành.</p>
         </article>
         <article class="polaroid">
-          <img class="journey-img" src="images/primary.jpg" alt="THPT">
+          <img class="journey-img" src="images/LON.jpg" alt="THPT">
           <h3>High School</h3><p>Thanh xuân của hiện tại.</p>
         </article>
       </div>
@@ -124,7 +125,7 @@
         <h2>Memory Archive</h2>
         <p>Một vài khung hình lưu giữ thời gian.</p>
       </div>
-      <div class="memory-grid">
+    <div class="memory-grid">
         <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800" alt="Memory">
         <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Memory">
         <img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?w=800" alt="Memory">
