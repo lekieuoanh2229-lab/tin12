@@ -168,16 +168,16 @@
 
   <div class="song">
     <img src="7tinh" alt="Thất tình">
-    <button onclick="playSong('music/song1.mp3')">Song 01</button>
+    <button onclick="playSong('7 tinh.mp3')">Thất tình</button>
   </div>
 
   <div class="song">
-    <img src="images/song2.jpg" alt="Ảnh bìa bài 2">
-    <button onclick="playSong('music/song2.mp3')">Song 02</button>
+    <img src="ntđt" alt="Ngã tư đường tình">
+    <button onclick="playSong('ntđt.mp3')">Ngã tư đường tình</button>
   </div>
 
   <div class="song">
-    <img src="images/song3.jpg" alt="Ảnh bìa bài 3">
+    <img src="egm" alt="Ảnh bìa bài 3">
     <button onclick="playSong('music/song3.mp3')">Song 03</button>
   </div>
 
