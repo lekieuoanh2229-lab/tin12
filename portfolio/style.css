@@ -437,3 +437,26 @@ footer a { color: #e4bd7f; }
   object-fit: cover;
   display: block;
 }
+.playlist {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.song {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.song img {
+  width: 65px;
+  height: 65px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.song button {
+  cursor: pointer;
+  padding: 10px 18px;
+}
