@@ -177,8 +177,8 @@
   </div>
 
   <div class="song">
-    <img src="egm" alt="Ảnh bìa bài 3">
-    <button onclick="playSong('music/song3.mp3')">Song 03</button>
+    <img src="egm" alt="Em gái mưa">
+    <button onclick="playSong('ssstik.io_1792159479489.mp3')">Em gái mưa</button>
   </div>
 
   <audio id="audio" controls></audio>
