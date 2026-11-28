@@ -1557,7 +1557,7 @@
     <article class="polaroid-card milestone-item">
       <div class="washi-tape bottom-right tape-peach" aria-hidden="true"></div>
       <div class="milestone-photo">
-        <img src="LON.jpg" alt="Khoảnh khắc THPT" loading="lazy" />
+        <img src="THPT.jpg" alt="Khoảnh khắc THPT" loading="lazy" />
       </div>
       <div class="polaroid-caption">
         <span class="name">Trung học phổ thông</span>
@@ -1624,6 +1624,91 @@
 
   @media (max-width: 768px) {
     .milestones-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+    <!-- ==========================================================
+     ẢNH KỶ NIỆM VỚI BẠN BÈ TRONG LỚP (3 - 4 ẢNH)
+     ========================================================== -->
+<section class="class-memories-section" aria-label="Kỷ niệm với các bạn trong lớp">
+  <div class="milestones-header">
+    <span class="milestones-badge">CLASSROOM ARCHIVE • BESTIES &amp; MEMORIES</span>
+    <h2>Kỷ niệm cùng đám bạn lớp mình</h2>
+  </div>
+
+  <div class="class-memories-grid">
+    <!-- Ảnh 1 -->
+    <article class="polaroid-card milestone-item">
+      <div class="washi-tape top-left tape-mint" aria-hidden="true"></div>
+      <div class="milestone-photo">
+        <img src="AE.jpg" alt="Kỷ niệm với CÁC BẠN" loading="lazy" />
+      </div>
+      <div class="polaroid-caption">
+        <span class="name">Giờ ra chơi / Hội trại</span>
+        <span class="stamp">MEM 01</span>
+      </div>
+    </article>
+
+    <!-- Ảnh 2 -->
+    <article class="polaroid-card milestone-item">
+      <div class="washi-tape top-left tape-peach" aria-hidden="true"></div>
+      <div class="milestone-photo">
+        <img src="hien.jpg" alt="Kỷ niệm với AE" loading="lazy" />
+      </div>
+      <div class="polaroid-caption">
+        <span class="name">Tụ tập cuối tuần</span>
+        <span class="stamp">MEM 02</span>
+      </div>
+    </article>
+
+    <!-- Ảnh 3 -->
+    <article class="polaroid-card milestone-item">
+      <div class="washi-tape bottom-right tape-mint" aria-hidden="true"></div>
+      <div class="milestone-photo">
+        <img src="TONG.jpg" alt="Kỷ niệm với bạn học" loading="lazy" />
+      </div>
+      <div class="polaroid-caption">
+        <span class="name">Ảnh dìm hàng / Nhây nhây</span>
+        <span class="stamp">MEM 03</span>
+      </div>
+    </article>
+
+    <!-- Ảnh 4 (muốn 3 ảnh thì xóa nguyên khối <article> này đi) -->
+    <article class="polaroid-card milestone-item">
+      <div class="washi-tape bottom-right tape-peach" aria-hidden="true"></div>
+      <div class="milestone-photo">
+        <img src="NHI.jpg" alt="Kỷ niệm với BẠN NHI" loading="lazy" />
+      </div>
+      <div class="polaroid-caption">
+        <span class="name">Đại gia đình 12A06</span>
+        <span class="stamp">MEM 04</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+  .class-memories-section {
+    max-width: 1080px;
+    margin: 36px auto;
+    padding: 0 20px;
+  }
+
+  .class-memories-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+  }
+
+  @media (max-width: 960px) {
+    .class-memories-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 560px) {
+    .class-memories-grid {
       grid-template-columns: 1fr;
     }
   }
